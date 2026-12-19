@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:id="@+id/n_title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:maxLines="1" android:ellipsize="end"
+        android:textAppearance="@android:style/TextAppearance.Material.Notification.Title"/>
+    <TextView android:id="@+id/n_sub" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="⏰ حان موعد التذكير"
+        android:textAppearance="@android:style/TextAppearance.Material.Notification"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp" android:layoutDirection="rtl">
+        <TextView android:id="@+id/b_ack" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="2"
+            android:layout_marginStart="4dp" android:background="@drawable/nb_big" android:gravity="center"
+            android:text="فهمت" android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/b_done" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:layout_marginStart="4dp" android:background="@drawable/nb_small" android:gravity="center"
+            android:text="✓ أكملت" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/b_snz" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1"
+            android:layout_marginStart="4dp" android:background="@drawable/nb_small" android:gravity="center"
+            android:text="⏰ تأجيل" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>
